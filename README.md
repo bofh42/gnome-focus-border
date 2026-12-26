@@ -84,7 +84,7 @@ corners of an app are wrong, add a line for it.
 - If the display scale changes while an X11 dialog is open, its border is off by a few pixels until it is moved.
 - Not tested: more than one monitor, 200 % scale, light theme, Chrome and Electron apps.
 
-Tested on Fedora 44 (GNOME 50) and AlmaLinux 10.3 (GNOME 49), both on Wayland.
+Tested with Wayland on Fedora 44 (GNOME 50), RHEL 10.3 and AlmaLinux 10.3 (both GNOME 49).
 
 ## License
 
