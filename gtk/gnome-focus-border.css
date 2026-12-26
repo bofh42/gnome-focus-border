@@ -1,0 +1,16 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+/* Copyright (C) 2026-present Peter Tuschy (foss@bofh42.de) */
+
+/* Need to be adjusted to your theme. I'm using Adwaita dark theme. */
+/* https://htmlcolorcodes.com/colors/dark-red/ */
+@define-color title_standout_color #7B0000;
+@define-color title_backdrop_color #2d2d2d;
+
+
+/* title/headerbar colors */
+headerbar, .titlebar, .header-bar.default-decoration {
+    background: @title_standout_color;
+}
+headerbar:backdrop, .titlebar:backdrop, .header-bar.default-decoration:backdrop {
+    background: @title_backdrop_color;
+}

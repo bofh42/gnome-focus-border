@@ -1,0 +1,8 @@
+{
+  "uuid": "gnome-focus-border@bofh42.github.com",
+  "name": "GNOME Focus Border",
+  "description": "Coloured border around every window, so you always see which one has the focus. Works for every app, also flatpaks and X11.",
+  "version-name": "0.9.9",
+  "url": "https://github.com/bofh42/gnome-focus-border",
+  "shell-version": ["49", "50"]
+}
